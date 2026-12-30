@@ -34,6 +34,7 @@ const COPY = {
     explored: ["What is car spotting?", "Car identifier", "Licence plate blur", "Car meets", "Guess the car", "Car clubs", "Cars to spot"],
     legalLinks: ["Legal information", "Terms (CGU)", "Privacy policy", "Community standards"],
     signature: "Made for people who stop mid-sentence when a V12 goes by.",
+    credit: "Website by",
     language: "Language",
   },
   fr: {
@@ -47,6 +48,7 @@ const COPY = {
     explored: ["C'est quoi le carspotting ?", "Identifier une voiture", "Flouter une plaque", "Rassos auto", "Devine la caisse", "Clubs auto", "Voitures à spotter"],
     legalLinks: ["Mentions légales", "CGU", "Confidentialité", "Standards communautaires"],
     signature: "Pour celles et ceux qui s'arrêtent au milieu d'une phrase quand passe un V12.",
+    credit: "Site réalisé par",
     language: "Langue",
   },
 };
@@ -168,6 +170,13 @@ export default function Footer() {
           </nav>
           <p>{t.signature}</p>
         </div>
+
+        <p className="mt-3 text-sm font-medium text-fog">
+          {t.credit}{" "}
+          <a href="https://pagy.fr" target="_blank" rel="nofollow noopener" className="underline underline-offset-4 transition-colors hover:text-snow">
+            Pagy
+          </a>
+        </p>
       </div>
     </footer>
   );
