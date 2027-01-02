@@ -173,7 +173,7 @@ export default function Footer() {
 
         <p className="mt-3 text-sm font-medium text-fog">
           {t.credit}{" "}
-          <a href="https://pagy.fr" target="_blank" rel="nofollow noopener" className="underline underline-offset-4 transition-colors hover:text-snow">
+          <a href="https://pagy.fr" target="_blank" rel="noopener" className="underline underline-offset-4 transition-colors hover:text-snow">
             Pagy
           </a>
         </p>
